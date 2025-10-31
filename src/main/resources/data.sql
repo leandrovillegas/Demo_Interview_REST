@@ -1,0 +1,21 @@
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (1, 'Apple','12.35','1', 'true','ANECOOP');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (2, 'Banana','10','0', 'false','SANLUCAR');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (3, 'Peach','2.35','1', 'true','UNICA');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (4, 'Watermelon','5.5', '1', 'true','GARCIA_ARANDA');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (5, 'Grape','8.75','1', 'true','FRUITS');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (6, 'Orange','3.25','0', 'false','FRUITS');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (7, 'Strawberry','15.5','1', 'true','ANECOOP');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (8, 'Pineapple','7.9','1', 'true','FRUITS');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (9, 'Mango','11.0','0', 'false','FRUITS');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (10, 'Kiwi','9.5','1', 'true','ANECOOP');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (11, 'Pear', '6.2', '1', 'true', 'ANECOOP');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (12, 'Cherry', '14.8', '0', 'false', 'FRUITS');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (13, 'Plum', '4.7', '1', 'true', 'SANLUCAR');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (14, 'Melon', '5.3', '1', 'true', 'GARCIA_ARANDA');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (15, 'Papaya', '9.1', '0', 'false', 'UNICA');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (16, 'Lemon', '3.0', '1', 'true', 'ANECOOP');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (17, 'Blueberry', '18.4', '1', 'true', 'FRUITS');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (18, 'Raspberry', '16.9', '0', 'false', 'SANLUCAR');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (19, 'Avocado', '12.6', '1', 'true', 'GARCIA_ARANDA');
+INSERT INTO fruit (id, name, price, quantity, available, brand) VALUES (20, 'Coconut', '8.2', '0', 'false', 'UNICA');
+
